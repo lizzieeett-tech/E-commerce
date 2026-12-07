@@ -1,8 +1,3 @@
-const itens = [
-    { nome : " Camiseta " , preco : 50 , quantidade : 2 } ,
-    { nome : " Tenis " , preco : 150 , quantidade : 1 }
-];
-
 function calcularSubtotal ( itens ) {
     let subtotal = 0;
     for (let item of itens ) {
@@ -12,7 +7,11 @@ function calcularSubtotal ( itens ) {
 }
 
 function contarItens ( itens ) {
+    let total = 0;
 
+    for(let item of itens) {
+        total += item.quantidade;
+    }
 
     return 0;
 }
