@@ -5,8 +5,8 @@
 
 function calcularSubtotal ( itens ) {
     let subtotal = 0;
-    for (let item of itens ) {
-    subtotal += item . preco * item . quantidade ;
+        for (let item of itens ) {
+        subtotal += item . preco * item . quantidade ;
     }
     return subtotal ;
 }
@@ -20,4 +20,21 @@ function contarItens ( itens ) {
 
     return 0;
 }
->>>>>>> feature/carrinho
+
+//===========================================================
+// SEÇÃO 2 - CUPONS DE DESCONTO
+// ==========================================================
+
+
+
+
+// ==========================================================
+// SEÇÃO 3 - FINALIZACAO DA COMPRA
+// ==========================================================
+
+
+
+
+// ==========================================================
+// SECÃO 4 - TESTES
+// ==========================================================
