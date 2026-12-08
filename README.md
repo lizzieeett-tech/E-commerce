@@ -16,6 +16,7 @@ Sistema desenvolvido em Javascript para gerenciar o fluxo de finalização de co
 
 ## Tecnologias 
 * JavaScipt
+* Node.js
 * Git
 * GitHub
 
