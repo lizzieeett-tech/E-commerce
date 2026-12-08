@@ -18,9 +18,9 @@ function contarItens ( itens ) {
     }
 }
 
-//===========================================================
-// SEÇÃO 2 - CUPONS DE DESCONTO
-// ==========================================================
+// ========================================
+// SECAO 2 - CUPONS DE DESCONTO
+// ========================================
 
 function aplicarCupom(subtotal, codigo) {
     let total = subtotal;
@@ -38,18 +38,16 @@ function aplicarCupom(subtotal, codigo) {
     return total;
 }
 
-
 // ==========================================================
 // SEÇÃO 3 - FINALIZACAO DA COMPRA
 // ==========================================================
 
 function finalizarCompra(itens, codigoCupom) {
-    const subtotal = calcularSubtotal(itens);
-    const total = aplicarCupom(subtotal, codigoCupom);
+    const subtotal = calcularSubTotal(itens);
+    const total = aplicarCupons(subtotal, codigoCupom);
 
-    // TODO: calcular a quantidade total de itens.
-
-    // TODO: calcular o valor do desconto.
+    const quantidade = contarItens(itens);
+    const total = subtotal * 0.90;
 
     return {
         quantidadeItens: 0,
@@ -62,4 +60,12 @@ function finalizarCompra(itens, codigoCupom) {
 // ========================================
 // SECAO 4 - TESTES
 // ========================================
+const itens = [
+    { nome: "Camiseta", preco: 50, quantidade: 2 },
+    { nome: "Tenis", preco: 150, quantidade: 1 }
+];
+
+console.log(finalizarCompra(itens, "DESC10"));
+
+// TODO: adicionar os demais cenarios de teste.
 
