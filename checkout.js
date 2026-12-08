@@ -52,10 +52,10 @@ function finalizarCompra(itens, codigoCupom) {
     return {
         quantidadeItens: 0,
         subtotal: subtotal,
-        desconto: 0,
+        desconto: desconto,
         total: total
     }
-};
+}
 
 // =================================================
 // SECAO 4 - TESTES
