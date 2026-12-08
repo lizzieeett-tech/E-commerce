@@ -4,8 +4,6 @@ const itens = [
       ];
     console . log ( finalizarCompra ( itens , " DESC10 ") ) ;
 
-// Teste da funcionalidade - 01 - Carrinho
-
 // 01. Desconto de 10% (Subtotal 250 -> 225)
     console.log("Desconto de 10%:" , finalizarCompra(itens, "DESC10"));
 
