@@ -29,14 +29,14 @@ function aplicarCupom(subtotal, codigo) {
 
     if (codigo === "DESC10") {
         total = subtotal * 0.90;
+    } else if (codigo === "DESC20" && subtotal >= 200) {
+        total = subtotal * 0.8;
+    }   else if (codigo === "FRETEGRATIS") {
+        total = subtotal - 15;
     }
-
-    // TODO: implementar o cupom DESC20.
-
-    // TODO: implementar o cupom FRETEGRATIS.
-
-    // TODO: garantir que o valor nao seja negativo.
-
+    if (total < 0) {
+        total = 0;
+    }
     return total;
 }
 
