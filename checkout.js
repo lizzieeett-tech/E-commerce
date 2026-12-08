@@ -91,4 +91,3 @@ const itens = [
 // 06. Desconto superior ao subtotal (Subtotal 10 -> Total 0)
     const itensBaratos = [{ nome: "Meia", preco: 10, quantidade: 1 }];
       console.log("Desconto maior que subtotal:", finalizarCompra(itensBaratos, "FRETEGRATIS"));
->>>>>>> test/checkout
