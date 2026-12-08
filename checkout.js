@@ -2,7 +2,11 @@
 // SEÇÃO 1 - CARRINHO 
 //=========================================================== 
 
+<<<<<<< HEAD
 function calcularSubtotal ( itens ) {
+=======
+function calcularSubtotal(itens) {
+>>>>>>> test/checkout
     let subtotal = 0;
         for (let item of itens ) {
         subtotal += item . preco * item . quantidade ;
@@ -29,7 +33,7 @@ function aplicarCupom(subtotal, codigo) {
         total = subtotal * 0.90;
     } else if (codigo === "DESC20" && subtotal >= 200) {
         total = subtotal * 0.8;
-    }   else if (codigo === "FRETEGRATIS") {
+    } else if (codigo === "FRETEGRATIS") {
         total = subtotal - 15;
     }
     if (total < 0) {
@@ -54,18 +58,38 @@ function finalizarCompra(itens, codigoCupom) {
         subtotal: subtotal,
         desconto: 0,
         total: total
-    };
-}
+    }
 
-// ========================================
+// =================================================
 // SECAO 4 - TESTES
-// ========================================
+// =================================================
+
 const itens = [
-    { nome: "Camiseta", preco: 50, quantidade: 2 },
-    { nome: "Tenis", preco: 150, quantidade: 1 }
-];
+    { nome : " Camiseta " , preco : 50 , quantidade : 2 } ,
+    { nome : " Tenis " , preco : 150 , quantidade : 1 }
+      ];
+    console . log ( finalizarCompra ( itens , " DESC10 ") ) ;
 
-console.log(finalizarCompra(itens, "DESC10"));
+// 01. Desconto de 10% (Subtotal 250 -> 225)
+    console.log("Desconto de 10%:" , finalizarCompra(itens, "DESC10"));
 
-// TODO: adicionar os demais cenarios de teste.
+// 02. Desconto de 20% (Subtotal 250 -> 225)
+    console.log("Desconto de 20%:" , finalizarCompra(itens, "DESC20"));
+
+// 03. Compra abaixo do valor mínimo (Subtotal 100 -> Total 100)
+    const itensValorBaixo = [{ nome: "Calça", preco: 100, quantidade: 1}];
+      console.log("Abaixo do mínimo:", finalizarCompra(itensValorBaixo, "DESC20"));
+
+// 04. Desconto fixo (Subtotal 250 -> Total 235)
+    console.log("Desconto fixo:" , finalizarCompra(itens, "FRETEGRATIS"));
+
+// 05. Cupom inválido (Subtotal 250 -> Total 250)
+    console.log("Cupom inválido:" , finalizarCompra(itens, "INVALIDO"));
+
+// 06. Desconto superior ao subtotal (Subtotal 10 -> Total 0)
+    const itensBaratos = [{ nome: "Meia", preco: 10, quantidade: 1 }];
+      console.log("Desconto maior que subtotal:", finalizarCompra(itensBaratos, "FRETEGRATIS"));
+
+    };
+
 
