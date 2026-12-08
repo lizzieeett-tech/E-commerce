@@ -1,5 +1,5 @@
 //===========================================================
-// SEÇÃO 2 - FINALIZACAO DA COMPRA 
+// SEÇÃO 3 - FINALIZACAO DA COMPRA 
 //=========================================================== 
 
 function finalizarCompra(itens, codigoCupom) {
