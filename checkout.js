@@ -2,11 +2,7 @@
 // SEÇÃO 1 - CARRINHO 
 //=========================================================== 
 
-<<<<<<< HEAD
-function calcularSubtotal ( itens ) {
-=======
 function calcularSubtotal(itens) {
->>>>>>> test/checkout
     let subtotal = 0;
         for (let item of itens ) {
         subtotal += item . preco * item . quantidade ;
@@ -59,6 +55,7 @@ function finalizarCompra(itens, codigoCupom) {
         desconto: 0,
         total: total
     }
+};
 
 // =================================================
 // SECAO 4 - TESTES
@@ -90,6 +87,5 @@ const itens = [
     const itensBaratos = [{ nome: "Meia", preco: 10, quantidade: 1 }];
       console.log("Desconto maior que subtotal:", finalizarCompra(itensBaratos, "FRETEGRATIS"));
 
-    };
 
 
