@@ -21,7 +21,7 @@ Sistema desenvolvido em Javascript para gerenciar o fluxo de finalização de co
 
 ## Estrutura do Projeto 
 ```text 
-E-COMMERCE/
+E-commerce/
 - .gitignore
 - checkout.js
 - README.md
