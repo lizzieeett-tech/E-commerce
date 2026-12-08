@@ -9,4 +9,10 @@ function finalizarCompra(itens, codigoCupom) {
     const quantidade = contarItens(itens);
     const desconto = subtotal - total;
 
+    return {
+        quantidadeItens: 0,
+        subtotal: subtotal,
+        desconto: 0,
+        total: total
+    }
 }
