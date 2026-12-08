@@ -2,6 +2,47 @@
 // SEÇÃO 1 - CARRINHO 
 //=========================================================== 
 
+function calcularSubtotal(itens) {
+    let subtotal = 0;
+
+    for (let item of itens) {
+        subtotal += item.preco * item.quantidade;
+    }
+
+    return subtotal;
+}
+
+function contarItens(itens) {
+    // TODO: calcular a quantidade total
+    // de unidades presentes no carrinho.
+
+    return 0;
+}
+
+// ========================================
+// SECAO 2 - CUPONS DE DESCONTO
+// ========================================
+
+function aplicarCupom(subtotal, codigo) {
+    let total = subtotal;
+
+    if (codigo === "DESC10") {
+        total = subtotal * 0.90;
+    } else if (codigo === "DESC20" && subtotal >= 200) {
+        total = subtotal * 0.8;
+    } else if (codigo === "FRETEGRATIS") {
+        total = subtotal - 15;
+    }
+    if (total < 0) {
+        total = 0;
+    }
+    return total;
+}
+
+// ========================================
+// SECAO 3 - FINALIZACAO DA COMPRA
+// ========================================
+
 function finalizarCompra(itens, codigoCupom) {
     const subtotal = calcularSubTotal(itens);
     const total = aplicarCupons(subtotal, codigoCupom);
@@ -15,6 +56,10 @@ function finalizarCompra(itens, codigoCupom) {
         desconto: 0,
         total: total
     }
+
+// =================================================
+// SECAO 4 - TESTES
+// =================================================
 
 const itens = [
     { nome : " Camiseta " , preco : 50 , quantidade : 2 } ,
@@ -41,3 +86,7 @@ const itens = [
 // 06. Desconto superior ao subtotal (Subtotal 10 -> Total 0)
     const itensBaratos = [{ nome: "Meia", preco: 10, quantidade: 1 }];
       console.log("Desconto maior que subtotal:", finalizarCompra(itensBaratos, "FRETEGRATIS"));
+
+    };
+
+
